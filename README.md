@@ -72,3 +72,8 @@ src/
     └── java/com/bootcamp/onlineschool/
         └── OnlineSchoolApplicationTests.java
 ```
+## Git and GitHub Foundations Lab
+
+- Forked SchoolOnline repository and set origin to my fork.
+- Created and switched to the lab/git-foundations branch.
+- Updated .gitignore and documented Lab 0 steps in README.md.
