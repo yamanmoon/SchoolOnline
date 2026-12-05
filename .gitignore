@@ -3,6 +3,7 @@
 
 # Log file
 *.log
+logs/
 
 # BlueJ files
 *.ctxt
@@ -39,10 +40,10 @@ buildNumber.properties
 .gradle
 build/
 !gradle/wrapper/gradle-wrapper.jar
-!**/src/main/**/build/
-!**/src/test/**/build/
+!/src/main//build/
+!/src/test//build/
 
-# STS (Spring Tool Suite)
+# IDE and editor files
 .apt_generated
 .classpath
 .factorypath
@@ -50,50 +51,19 @@ build/
 .settings
 .springBeans
 .sts4-cache
-
-# IntelliJ IDEA
 .idea
 *.iws
 *.iml
 *.ipr
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
-
-# NetBeans
+!/src/main//out/
+!/src/test//out/
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
-
-# VS Code
 .vscode/
-
-# Mac
-.DS_Store
-
-# Windows
-Thumbs.db
-ehthumbs.db
-Desktop.ini
-
-# Application specific
-application-local.properties
-application-dev.properties
-logs/
-
-# H2 Database files
-*.db
-*.trace.db
-*.lock.db
-
-# Temporary files
-*.tmp
-*.temp
-*~
-
-# IDE specific files
 *.swp
 *.swo
 *~
@@ -104,5 +74,20 @@ logs/
 ._*
 .Spotlight-V100
 .Trashes
-ehthumbs.db
 Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Application specific and environment files
+application-local.properties
+application-dev.properties
+.env
+
+# H2 Database files
+*.db
+*.trace.db
+*.lock.db
+
+# Temporary files
+*.tmp
+*.temp
